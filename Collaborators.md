@@ -6,7 +6,7 @@ Code Institute student working on final e-commerce project submission, who loves
 
 <img src="https://media.licdn.com/dms/image/D4E03AQGo-ROyxiL8oA/profile-displayphoto-shrink_800_800/0/1694693413834?e=1711584000&v=beta&t=LT39tuIE44T_MvCr8H3eZ_rv32ZDYL757nOwwE0ogks" height="200" />
 
-[LinkedIn](https://www.linkedin.com/in/keracudmore) | [GitHub](https://github.com/ajmccredie)
+[LinkedIn](https://www.linkedin.com/in/aj-mccredie-757622290/) | [GitHub](https://github.com/ajmccredie)
 
 ###  Alfred Ayre
 
