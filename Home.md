@@ -1,4 +1,4 @@
-
+![EconoMate Banner](https://github.com/AlfredA93/Hackathon-Calculator/blob/main/assets/economate.png)
 
 # Welcome to the EconoMate project wiki!
 
