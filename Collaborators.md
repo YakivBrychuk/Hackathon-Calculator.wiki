@@ -2,7 +2,7 @@
 
 ###  AJ McCredie
 
-"Short Description about you"
+Code Institute student working on final e-commerce project submission, who loves the flying trapeze and helping others succeed.
 
 <img src="https://media.licdn.com/dms/image/D4E03AQGo-ROyxiL8oA/profile-displayphoto-shrink_800_800/0/1694693413834?e=1711584000&v=beta&t=LT39tuIE44T_MvCr8H3eZ_rv32ZDYL757nOwwE0ogks" height="200" />
 
@@ -14,13 +14,13 @@ Project Scrum Master
 
 Recent Code Institute Graduate with a love for supporting a health and happiness in both society and the environment.
 
-<img src="https://code-institute-room.slack.com/files/U056J1P1YNA/F06ESQNJSJ1/img_0907.jpg" height="200" />
+<img src="https://media.licdn.com/dms/image/D4D35AQGJZIpxkU9MEQ/profile-framedphoto-shrink_800_800/0/1697563893162?e=1706529600&v=beta&t=iOPEn4YVENdg_YYG5G-Zu5JSkEMBt8RpU1ux8wwjR1U" height="200" />
 
 [LinkedIn](https://www.linkedin.com/in/alfredayre/) | [GitHub](https://github.com/AlfredA93)
 
 ###  Tanguy L'Alexandre
 
-Description about you
+A current Code Institute graduate with a passion for technologies, video games , and  cooking.
 
 <img src="https://media.licdn.com/dms/image/D4E03AQEjrxD-8aS5-A/profile-displayphoto-shrink_800_800/0/1697102202203?e=1711584000&v=beta&t=MhN-IYxx_ovqNy6M00TmIuVjCLigTG8rfNwNDJNz-EI" height="200" />
 
@@ -44,7 +44,7 @@ Code Institute student currently working on PP3, a seasoned business consultant,
 
 ###  Yakiv Brychuk
 
-Code Institute alumni currently working on PP3, enthusiastic about the tech world, aspiring to contribute to cutting-edge tech innovations..
+Code Institute alumni currently working on PP3, enthusiastic about the tech world, aspiring to contribute to cutting-edge tech innovations.
 
 <img src="https://media.licdn.com/dms/image/C4D03AQFHoVEjbhjBXg/profile-displayphoto-shrink_800_800/0/1594716383170?e=1711584000&v=beta&t=l080gL8mBHw5Ix4NFk8xUDYFaUkIBIEvzvljSObki_8" height="200" />
 
